@@ -138,5 +138,5 @@ make smoke     # end-to-end: handshake, all 9 tools, health
 redistribute it; do not use it to ship a product that competes with this software
 or with a product the licensor provides using it.
 
-Required Notice: Copyright 2026 cha0skvlt (https://github.com/cha0skvlt)
+Required Notice: Copyright 2026 Eugene Grossbart (https://github.com/egrossbart)
 **Edit weights inside a GGUF model.** Apply a learned change to the right weights and write a new f16 model, with the rest copied through.
